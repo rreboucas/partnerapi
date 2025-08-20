@@ -1,0 +1,6 @@
+{
+  "client_id": "a1218192-6d90-4a2b-9ea3-0c98b95cef8c",
+  "client_secret": "YOUR_CLIENT_SECRET_HERE",
+  "grant_type": "client_credentials",
+  "callback_url": "https://trailsignup-c73971618265f0.lightning.force.com/services/apexrest/api/auth/callback/"
+}
